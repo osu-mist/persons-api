@@ -150,7 +150,7 @@ class UtilsTestCase(unittest.TestCase):
         logging.debug(f'Sent request to {requested_url}, params = {params}')
         status_code = response.status_code
         response_code_details = textwrap.dedent(f'''
-            Expected {expected_status_code}, recieved {status_code}
+            Expected {expected_status_code}, received {status_code}
             Response body:''')
         response_body = json.dumps(response.json(), indent=4)
         logging.debug(f'{response_code_details}\n{response_body})')

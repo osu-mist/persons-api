@@ -20,7 +20,7 @@ describe('Test jobs-dao', () => {
   /**
    * createDaoProxy creates a proxy DAO using an array of results. dbReturns specifies the result
    * for the specific call index. The last entry of dbReturns is repeated for calls beyond
-   * what is specifed in dbReturns.
+   * what is specified in dbReturns.
    *
    * @param {object[]} dbReturns an array of results
    * @returns {object} a proxy DAO

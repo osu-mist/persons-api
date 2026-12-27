@@ -34,7 +34,7 @@ const adminApp = express();
 const adminAppRouter = express.Router();
 
 /*
- * Use the simple query parser to prevent the parameters which contain square brackets be parsed as
+ * Use the simple query parser to prevent parameters which contain square brackets from being parsed as
  * a nested object
  */
 app.set('query parser', 'simple');
