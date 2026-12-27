@@ -12,7 +12,7 @@ const addressResourceAttributes = addressResourceProp.attributes;
 const addressResourceKeys = _.keys(addressResourceAttributes.properties);
 
 /**
- * Some fields need to be massaged before the can be passed to the serializer
+ * Some fields need to be massaged before they can be passed to the serializer
  *
  * @param {object} rawAddresses raw address data from data source
  */

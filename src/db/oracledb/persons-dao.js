@@ -48,7 +48,7 @@ const getPerson = async (connection, osuId) => {
   const { rows } = await connection.execute(contrib.getPersonById(), query);
 
   if (rows.length > 1) {
-    throw new Error('Expect a single object but got multiple results.');
+    throw new Error('Expected a single object but got multiple results.');
   }
 
   return !_.isEmpty(rows) ? rows[0] : undefined;

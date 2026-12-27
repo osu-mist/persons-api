@@ -38,7 +38,7 @@ const badRequest = (details) => {
 };
 
 /**
- * [401] Return a Unauthorized error object
+ * [401] Return an Unauthorized error object
  *
  * @returns {object} Unauthorized error object
  */
@@ -53,7 +53,7 @@ const unauthorized = () => new JsonApiError(error(
  * [403] Return a Forbidden error object
  *
  * @param {string} detail A human-readable explanation
- * @returns {object} Unauthorized error object
+ * @returns {object} Forbidden error object
  */
 const forbidden = (detail) => new JsonApiError(error(
   '403',
@@ -89,7 +89,7 @@ const conflict = (detail) => new JsonApiError(error(
 ));
 
 /**
- * [500] Return a Internal Server Error error object
+ * [500] Return an Internal Server Error error object
  *
  * @param {string} detail A human-readable explanation
  * @returns {object} Internal Server Error error object
